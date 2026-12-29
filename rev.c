@@ -1,7 +1,5 @@
-#include <stdio.h>
-int main() {
-    int n = 1234, r = 0;
+int reverse(int n) {
+    int r = 0;
     while (n > 0) { r = r * 10 + n % 10; n /= 10; }
-    printf("Reverse = %d\n", r);
-    return 0;
+    return r;
 }
