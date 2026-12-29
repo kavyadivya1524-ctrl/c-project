@@ -1,8 +1,4 @@
-#include <stdio.h>
-int main() {
-    int a = 10, b = 25, c = 15;
+int biggest3(int a, int b, int c) {
     int big = a > b ? a : b;
-    if (c > big) big = c;
-    printf("Biggest = %d\n", big);
-    return 0;
+    return c > big ? c : big;
 }
